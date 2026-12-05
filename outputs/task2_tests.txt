@@ -1,0 +1,28 @@
+test_automatic_discount_cap_90000 (test_checkout_v1.TestCheckoutV1BusinessRules.test_automatic_discount_cap_90000) ... ok
+test_discount_never_applies_to_shipping_and_voucher_is_always_zero (test_checkout_v1.TestCheckoutV1BusinessRules.test_discount_never_applies_to_shipping_and_voucher_is_always_zero) ... ok
+test_discount_threshold_and_floor_rounding (test_checkout_v1.TestCheckoutV1BusinessRules.test_discount_threshold_and_floor_rounding) ... ok
+test_free_shipping_boundary_uses_pre_discount_subtotal (test_checkout_v1.TestCheckoutV1BusinessRules.test_free_shipping_boundary_uses_pre_discount_subtotal) ... ok
+test_cli_errors_exit_with_code_1_and_stderr (test_checkout_v1.TestCheckoutV1CLI.test_cli_errors_exit_with_code_1_and_stderr) ... ok
+test_cli_raw_json_floats_100_point_0_and_1e9_are_rejected (test_checkout_v1.TestCheckoutV1CLI.test_cli_raw_json_floats_100_point_0_and_1e9_are_rejected) ... ok
+test_cli_with_sample_v1_file_and_stdin_and_dash (test_checkout_v1.TestCheckoutV1CLI.test_cli_with_sample_v1_file_and_stdin_and_dash) ... ok
+test_extra_fields_are_ignored (test_checkout_v1.TestCheckoutV1ValidationAndResilience.test_extra_fields_are_ignored) ... ok
+test_id_is_not_validated_and_preserved_as_is_or_none (test_checkout_v1.TestCheckoutV1ValidationAndResilience.test_id_is_not_validated_and_preserved_as_is_or_none) ... ok
+test_missing_required_fields_rejected (test_checkout_v1.TestCheckoutV1ValidationAndResilience.test_missing_required_fields_rejected) ... ok
+test_non_object_elements_and_middle_error_do_not_stop_array (test_checkout_v1.TestCheckoutV1ValidationAndResilience.test_non_object_elements_and_middle_error_do_not_stop_array) ... ok
+test_out_of_range_and_invalid_types_rejected_for_subtotal_and_shipping (test_checkout_v1.TestCheckoutV1ValidationAndResilience.test_out_of_range_and_invalid_types_rejected_for_subtotal_and_shipping) ... ok
+test_valid_endpoints_zero_and_one_billion_return_exact_ints (test_checkout_v1.TestCheckoutV1ValidationAndResilience.test_valid_endpoints_zero_and_one_billion_return_exact_ints) ... ok
+test_duplicate_keeps_first_even_when_first_was_excluded (test_orders.TestOrderRulesUnit.test_duplicate_keeps_first_even_when_first_was_excluded) ... ok
+test_each_exclusion_reason_individually (test_orders.TestOrderRulesUnit.test_each_exclusion_reason_individually) ... ok
+test_exclusion_priority_order_on_multi_violation_rows (test_orders.TestOrderRulesUnit.test_exclusion_priority_order_on_multi_violation_rows) ... ok
+test_non_integer_amount_raises_value_error_with_context (test_orders.TestOrderRulesUnit.test_non_integer_amount_raises_value_error_with_context) ... ok
+test_valid_vnd_usd_and_zero_amount_use_exact_int (test_orders.TestOrderRulesUnit.test_valid_vnd_usd_and_zero_amount_use_exact_int) ... ok
+test_cross_file_consistency_clean_and_summary (test_orders.TestRealDatasetAndReconciliation.test_cross_file_consistency_clean_and_summary) ... ok
+test_excluded_rows_point_to_exact_source_lines_and_reasons (test_orders.TestRealDatasetAndReconciliation.test_excluded_rows_point_to_exact_source_lines_and_reasons) ... ok
+test_independent_recalculation_matches_summary (test_orders.TestRealDatasetAndReconciliation.test_independent_recalculation_matches_summary) ... ok
+test_partition_invariant_every_source_row_in_exactly_one_set (test_orders.TestRealDatasetAndReconciliation.test_partition_invariant_every_source_row_in_exactly_one_set) ... ok
+test_reconciliation_from_draft_report_to_clean_revenue (test_orders.TestRealDatasetAndReconciliation.test_reconciliation_from_draft_report_to_clean_revenue) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.958s
+
+OK

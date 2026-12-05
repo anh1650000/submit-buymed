@@ -1,0 +1,15 @@
+Processed 50 rows -> clean=20, excluded=30, revenue_vnd=9582500
+
+=== DOI CHIEU BAO CAO NHAP -> DU LIEU CHUAN ===
+Tong so dong nguon        : 50
+Tong cong truc tiep (raw) : 24,470,150 VND
+Dieu chinh theo tung loai:
+  - DUPLICATE ( 5 dong)       : -1,550,025 VND
+  - STATUS (22 dong)          : -13,950,000 VND
+  - MISSING_AMOUNT ( 1 dong)  : +0 VND
+  - NEGATIVE_AMOUNT ( 1 dong) : +100 VND
+  - CURRENCY ( 1 dong)        : -200 VND
+  - USD -> VND ( 1 don)      : +612,475 VND
+So don hop le             : 20
+Tong doanh thu sau sua    : 9,582,500 VND
+Kiem tra cong don doi chieu: 9,582,500 VND (khop=True)

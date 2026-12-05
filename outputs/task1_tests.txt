@@ -1,0 +1,15 @@
+test_duplicate_keeps_first_even_when_first_was_excluded (test_orders.TestOrderRulesUnit.test_duplicate_keeps_first_even_when_first_was_excluded) ... ok
+test_each_exclusion_reason_individually (test_orders.TestOrderRulesUnit.test_each_exclusion_reason_individually) ... ok
+test_exclusion_priority_order_on_multi_violation_rows (test_orders.TestOrderRulesUnit.test_exclusion_priority_order_on_multi_violation_rows) ... ok
+test_non_integer_amount_raises_value_error_with_context (test_orders.TestOrderRulesUnit.test_non_integer_amount_raises_value_error_with_context) ... ok
+test_valid_vnd_usd_and_zero_amount_use_exact_int (test_orders.TestOrderRulesUnit.test_valid_vnd_usd_and_zero_amount_use_exact_int) ... ok
+test_cross_file_consistency_clean_and_summary (test_orders.TestRealDatasetAndReconciliation.test_cross_file_consistency_clean_and_summary) ... ok
+test_excluded_rows_point_to_exact_source_lines_and_reasons (test_orders.TestRealDatasetAndReconciliation.test_excluded_rows_point_to_exact_source_lines_and_reasons) ... ok
+test_independent_recalculation_matches_summary (test_orders.TestRealDatasetAndReconciliation.test_independent_recalculation_matches_summary) ... ok
+test_partition_invariant_every_source_row_in_exactly_one_set (test_orders.TestRealDatasetAndReconciliation.test_partition_invariant_every_source_row_in_exactly_one_set) ... ok
+test_reconciliation_from_draft_report_to_clean_revenue (test_orders.TestRealDatasetAndReconciliation.test_reconciliation_from_draft_report_to_clean_revenue) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.008s
+
+OK
